@@ -26,7 +26,7 @@
 <br/>
 <img src="https://img.shields.io/badge/Started-06%2F02%2F2026-blue?style=flat" alt="started"/>
 &nbsp;
-<a href="http://tvlists.weforks.org/"><img src="https://img.shields.io/badge/Live_Demo-155724?style=flat&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+<a href="http://tvlists.weforks.org/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
 </p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white"/>
@@ -78,7 +78,7 @@ Push to GitHub — your server updates itself. A self-deploying Docker container
 <br/>
 <img src="https://img.shields.io/badge/Started-01%2F02%2F2026-blue?style=flat" alt="started"/>
 &nbsp;
-<a href="https://todo.weforks.org/"><img src="https://img.shields.io/badge/Live_Demo-155724?style=flat&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+<a href="https://todo.weforks.org/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
 </p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white"/>
@@ -131,7 +131,7 @@ Stop rewriting login pages. Drop this into any project — registration, login, 
 <br/>
 <img src="https://img.shields.io/badge/Started-25%2F01%2F2026-blue?style=flat" alt="started"/>
 &nbsp;
-<a href="https://sec.weforks.org/"><img src="https://img.shields.io/badge/Live_Demo-155724?style=flat&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+<a href="https://sec.weforks.org/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
 </p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white"/>
@@ -161,7 +161,7 @@ Someone plugs in an unknown USB — the workstation locks instantly. Security La
 <br/>
 <img src="https://img.shields.io/badge/Started-05%2F01%2F2026-blue?style=flat" alt="started"/>
 &nbsp;
-<a href="https://piehook.weforks.org/"><img src="https://img.shields.io/badge/Live_Demo-155724?style=flat&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+<a href="https://piehook.weforks.org/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
 </p>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
@@ -195,7 +195,7 @@ Live crypto dashboard that watches the market for you. Real-time candle data str
 <br/>
 <img src="https://img.shields.io/badge/Started-11%2F12%2F2025-blue?style=flat" alt="started"/>
 &nbsp;
-<a href="https://apk.weforks.org/"><img src="https://img.shields.io/badge/Live_Demo-155724?style=flat&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+<a href="https://apk.weforks.org/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
 </p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white"/>
@@ -228,7 +228,7 @@ Turn any website into an Android app in one click. Enter a URL, get a ready APK 
 <br/>
 <img src="https://img.shields.io/badge/Started-11%2F12%2F2025-blue?style=flat" alt="started"/>
 &nbsp;
-<a href="https://crazywalk.weforks.org/"><img src="https://img.shields.io/badge/Live_Demo-155724?style=flat&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+<a href="https://crazywalk.weforks.org/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
 </p>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
@@ -274,7 +274,7 @@ Never forget who owes you. This Telegram bot quietly reads your chats and tracks
 <br/>
 <img src="https://img.shields.io/badge/Started-18%2F10%2F2025-blue?style=flat" alt="started"/>
 &nbsp;
-<a href="https://israice.github.io/Github-Badge-Quest/"><img src="https://img.shields.io/badge/Live_Demo-155724?style=flat&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+<a href="https://israice.github.io/Github-Badge-Quest/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
 </p>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat&logo=githubpages&logoColor=white"/>
@@ -292,7 +292,7 @@ Want every badge on your GitHub profile? This guide shows you exactly how to unl
 <br/>
 <img src="https://img.shields.io/badge/Started-18%2F10%2F2025-blue?style=flat" alt="started"/>
 &nbsp;
-<a href="https://israice.github.io/Simple-SPA-Example/"><img src="https://img.shields.io/badge/Live_Demo-155724?style=flat&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+<a href="https://israice.github.io/Simple-SPA-Example/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
 </p>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white"/>
@@ -312,7 +312,7 @@ Need a website with smooth page transitions but no React overhead? Clone this, e
 <br/>
 <img src="https://img.shields.io/badge/Started-17%2F10%2F2025-blue?style=flat" alt="started"/>
 &nbsp;
-<a href="https://israice.github.io/Master-Ultimate-Cheatsheet/"><img src="https://img.shields.io/badge/Live_Demo-155724?style=flat&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+<a href="https://israice.github.io/Master-Ultimate-Cheatsheet/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
 </p>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
@@ -495,7 +495,7 @@ Stop wasting hours on job sites. Press START and let this tool search for jobs a
 <br/>
 <img src="https://img.shields.io/badge/Started-24%2F06%2F2025-blue?style=flat" alt="started"/>
 &nbsp;
-<a href="https://translateme.online/"><img src="https://img.shields.io/badge/Live_Demo-155724?style=flat&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+<a href="https://translateme.online/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
 </p>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white"/>
